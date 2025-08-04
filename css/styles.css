@@ -1,0 +1,143 @@
+/* General styles */
+body {
+    font-family: 'Poppins', sans-serif; /* Use a modern, creative font */
+    background-color: #dfc593; /* Light background color */
+    color: #333; /* Text color */
+    margin: 0;
+    padding: 0;
+}
+
+/* Header styles */
+header {
+    background-color: #333; /* Dark background for header */
+    color: #fff; /* White text */
+    padding: 20px;
+    text-align: center;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 2.5rem;
+}
+
+/* Navigation menu styles */
+nav ul {
+    list-style: none; /* Remove default list styling */
+    padding: 0;
+    margin: 0;
+    display: flex; /* Make the list horizontal */
+    justify-content: center; /* Center the navigation items */
+    background-color: #444; /* Slightly lighter background for nav */
+}
+
+nav ul li {
+    margin: 0 15px; /* Add spacing between items */
+}
+
+nav ul li a {
+    text-decoration: none; /* Remove underline */
+    color: #fff; /* White text */
+    font-size: 1.2rem;
+    padding: 10px 15px;
+    transition: background-color 0.3s, color 0.3s; /* Smooth hover effect */
+}
+
+nav ul li a:hover {
+    background-color: #fff; /* White background on hover */
+    color: #333; /* Dark text on hover */
+    border-radius: 5px; /* Rounded corners */
+}
+
+main {
+    padding: 20px;
+}
+
+section {
+    margin-bottom: 40px;
+}
+
+/* Gallery section styles */
+.gallery {
+    padding: 40px;
+    text-align: center;
+}
+
+.gallery h2 {
+    font-size: 2rem;
+    margin-bottom: 20px;
+    color: #444;
+}
+
+.grid-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr); /* 3 columns */
+    gap: 20px; /* Space between items */
+    padding: 20px;
+}
+
+.grid-item {
+    background-color: #e5a761; /* White background for items */
+    border: 1px solid #ddd; /* Light border */
+    border-radius: 10px; /* Rounded corners */
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1); /* Subtle shadow */
+    overflow: hidden;
+    transition: transform 0.3s, box-shadow 0.3s; /* Smooth hover effect */
+}
+
+.grid-item:hover {
+    transform: scale(1.05); /* Slight zoom on hover */
+    box-shadow: 0 6px 10px rgba(0, 0, 0, 0.2); /* Stronger shadow on hover */
+}
+
+.grid-item img {
+    width: 100%;
+    height: auto;
+    border-bottom: 1px solid #ddd; /* Separator line */
+}
+
+.grid-item h3 {
+    font-size: 1.5rem;
+    margin: 10px 0;
+    color: #333;
+}
+
+.grid-item p {
+    font-size: 1rem;
+    color: #666;
+    padding: 0 10px 10px;
+}
+
+/* Footer styles */
+footer {
+    background-color: #333;
+    color: #fff;
+    text-align: center;
+    padding: 10px;
+    margin-top: 20px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 20px 0;
+}
+
+table, th, td {
+    border: 1px solid #ccc;
+}
+
+th, td {
+    padding: 10px;
+    text-align: left;
+}
+
+@media (max-width: 600px) {
+    nav {
+        flex-direction: column;
+    }
+
+    nav a {
+        padding: 10px;
+    }
+}
+
